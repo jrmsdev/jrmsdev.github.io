@@ -14,7 +14,7 @@ Please, check the links below if you are interested in my work and technical
 experience.
 
 Work Profile
-: [Linkedin](https://uy.linkedin.com/in/jeremiascasteglione)
+: [Linkedin](https://www.linkedin.com/in/jeremiascasteglione)
 
 Github Users
 : [jrmsgit](https://github.com/jrmsgit)
