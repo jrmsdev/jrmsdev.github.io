@@ -16,16 +16,16 @@ experience.
 Work Profile
 : [Linkedin](https://www.linkedin.com/in/jeremiascasteglione)
 
+Github Projects
+: [jrmsdev](https://github.com/jrmsdev)
+: [chesslovaquia](https://github.com/chesslovaquia/chesslovaquia.github.io)
+: [tayrax](https://github.com/tayrax/tayrax.github.io)
+: [uruws](https://github.com/uruws)
+: [tsadm](https://github.com/tsadm)
+
 Github Users
 : [jrmsgit](https://github.com/jrmsgit)
 : [jctincan](https://github.com/jctincan)
-
-Github Projects
-: [jrmsdev](https://github.com/jrmsdev)
-: [chesslovaquia](https://github.com/chesslovaquia)
-: [uruws](https://github.com/uruws)
-: [tsadm](https://github.com/tsadm)
-: [munbot](https://github.com/munbot)
 
 ### Software contributions
 
