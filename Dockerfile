@@ -1,7 +1,7 @@
-FROM debian:forky-20260623-slim
+FROM debian:forky-20260713-slim
 
 LABEL maintainer="Jeremías Casteglione <jrmsdev@gmail.com>"
-LABEL version="260630"
+LABEL version="260723"
 
 USER root:root
 WORKDIR /root
