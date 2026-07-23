@@ -24,6 +24,6 @@ build:
 
 .PHONY: check
 check:
-	shellcheck hugo/*.sh
+	shellcheck httpd.sh docker/*.sh hugo/*.sh
 	npx tsc --noEmit
 	npm audit
