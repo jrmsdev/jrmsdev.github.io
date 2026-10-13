@@ -20,11 +20,14 @@ Github Projects
 : [jrmsdev](https://github.com/jrmsdev)
 : [chesslovaquia](https://github.com/chesslovaquia/chesslovaquia.github.io)
 : [tayrax](https://github.com/tayrax/tayrax.github.io)
+: [mundana](https://github.com/mundana-cositas-buenas/mundana-cositas-buenas.github.io)
 : [uruws](https://github.com/uruws)
 : [tsadm](https://github.com/tsadm)
 
 Github Users
 : [jrmsgit](https://github.com/jrmsgit)
+: [jcroots](https://github.com/jcroots)
+: [jrmstp](https://github.com/jrmstp)
 : [jctincan](https://github.com/jctincan)
 
 ### Software contributions
