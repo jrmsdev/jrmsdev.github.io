@@ -28,14 +28,16 @@ The dev server (Hugo + live reload) is what runs by default when you launch the 
 ## Dependency upgrades
 
 ```sh
-python3 upgrade.py   # checks and updates debian image + Hugo version in-place
+./upgrade.py --check   # report only (exit 2 if upgrades are available)
+./upgrade.py           # upgrade in-place (needs npm)
 ```
 
 Targets:
-- `FROM debian:forky-*-slim` in `Dockerfile`
 - `HUGO_VERSION=...` in `hugo/install.sh`
+- npm packages in `package.json` (and `package-lock.json`)
+- GitHub Actions versions in `.github/workflows/`
 
-When debian is bumped it also updates `LABEL version` in `Dockerfile` to today (`YYMMDD`).
+It includes major versions, so run `make check` and `make build` after upgrading. The `Dockerfile` (base image `jrmsdev/claude`, `LABEL version`) is not covered.
 
 ## Architecture
 
