@@ -1,9 +1,9 @@
-FROM jrmsdev/claude
+FROM jrmsdev/claude-devel:latest
 
 LABEL maintainer="Jeremías Casteglione <jrmsdev@gmail.com>"
-LABEL version="261203"
+LABEL version="261228"
 
-ENV JRMSDEV_UPDATE=261203
+ENV JRMSDEV_UPDATE=261228
 
 USER root:root
 WORKDIR /root
@@ -11,17 +11,17 @@ WORKDIR /root
 ENV USER=root
 ENV HOME=/root
 
-ENV DEBIAN_FRONTEND=noninteractive
+#ENV DEBIAN_FRONTEND=noninteractive
 
-RUN apt-get clean \
-	&& apt-get update -yy \
-	&& apt-get dist-upgrade -yy --purge \
-	&& apt-get install -yy --no-install-recommends npm \
-	&& apt-get clean \
-	&& apt-get autoremove -yy --purge \
-	&& rm -rf /var/lib/apt/lists/* \
-		/var/cache/apt/archives/*.deb \
-		/var/cache/apt/*cache.bin
+#RUN apt-get clean \
+#	&& apt-get update -yy \
+#	&& apt-get dist-upgrade -yy --purge \
+#	&& apt-get install -yy --no-install-recommends npm \
+#	&& apt-get clean \
+#	&& apt-get autoremove -yy --purge \
+#	&& rm -rf /var/lib/apt/lists/* \
+#		/var/cache/apt/archives/*.deb \
+#		/var/cache/apt/*cache.bin
 
 COPY ./hugo/install.sh /tmp/hugo-install.sh
 RUN /bin/sh /tmp/hugo-install.sh && rm -f /tmp/hugo-install.sh
